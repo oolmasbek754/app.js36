@@ -1,4 +1,4 @@
-// Ochko hisoblash uchun funksiya
+// Ochko hisoblash uchun funksiya.
 
 function points(games) {
     let count = 0;
